@@ -21,6 +21,7 @@ import AdminSchedule from "./pages/Admin/AdminSchedule/AdminSchedule.jsx";
 import AdminEquipment from "./pages/Admin/AdminEquiptment/AdminEquiptment.jsx";
 import PaymentForm from "./components/Payment/Payment.jsx";
 import AdminTrainer from "./pages/Admin/AdminTrainer/AdminTrainer.jsx";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
   return (
@@ -94,6 +95,7 @@ function App() {
           <Footer />
         </AuthProvider>
       </BrowserRouter>
+      <SpeedInsights />
     </>
   );
 }
